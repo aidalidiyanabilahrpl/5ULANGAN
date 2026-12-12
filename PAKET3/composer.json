@@ -1,0 +1,10 @@
+{
+    "name": "klinik/aida-paket3",
+    "description": "Aplikasi KlinikAida Paket 3",
+    "version": "1.0.0",
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    }
+}
